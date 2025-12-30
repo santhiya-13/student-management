@@ -1,0 +1,5 @@
+model\Student.class
+Controller\StudentController.class
+service\StudentService.class
+com\example\student_management\StudentRepository.class
+com\example\student_management\App.class
